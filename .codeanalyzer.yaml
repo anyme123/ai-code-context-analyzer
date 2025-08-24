@@ -1,0 +1,115 @@
+# AI代码上下文分析工具 - 项目配置示例
+# 将此文件放在项目根目录以自定义分析行为
+
+project:
+  name: "AI代码分析工具"
+  description: "基于Tree-sitter的多语言代码分析工具"
+  version: "1.0.0"
+  
+# 自定义忽略模式（会与全局配置合并）
+custom_ignore:
+  directories:
+    - "venv"
+    - "env"
+    - "__pycache__"
+    - ".pytest_cache"
+    - "htmlcov"
+    - "coverage"
+  files:
+    - "*.pyc"
+    - "*.pyo"
+    - "*.pyd"
+    - ".coverage"
+    - "*.log"
+    - "*.tmp"
+
+# 自定义包含扩展名
+custom_include:
+  extensions:
+    - "py"
+    - "yaml"
+    - "yml"
+    - "md"
+    - "txt"
+    - "json"
+
+# 导出模板配置
+export_templates:
+  # 简化版LLM格式
+  simple_llm:
+    format: "llmtxt"
+    include_comments: false
+    include_tests: false
+    include_docs: false
+    max_line_length: 80
+    
+  # 详细分析格式
+  detailed_analysis:
+    format: "llmtxt"
+    include_comments: true
+    include_tests: true
+    include_docs: true
+    include_imports: true
+    include_exports: true
+    include_file_tree: true
+    
+  # 符号摘要格式
+  symbols_only:
+    format: "repo_map"
+    include_source_code: false
+    include_comments: false
+    symbols_only: true
+
+# 分析选项
+analysis:
+  # 最大文件大小（超过此大小的文件将被跳过）
+  max_file_size: "5MB"
+  
+  # 最大项目大小
+  max_project_size: "500MB"
+  
+  # 是否分析测试文件
+  include_tests: true
+  
+  # 是否分析文档文件
+  include_docs: true
+  
+  # 符号提取深度
+  symbol_depth: 3
+  
+  # 是否提取注释
+  extract_comments: true
+  
+  # 是否提取文档字符串
+  extract_docstrings: true
+
+# 性能设置
+performance:
+  # 工作线程数（0表示自动检测）
+  worker_threads: 0
+  
+  # 是否启用缓存
+  enable_cache: true
+  
+  # 缓存大小限制
+  cache_size_limit: "100MB"
+  
+  # 是否启用文件监控
+  enable_file_watching: true
+
+# 输出设置
+output:
+  # 默认输出目录
+  directory: "./analysis_output"
+  
+  # 文件名模板
+  filename_template: "{timestamp}_{project_name}_{format}"
+  
+  # 时间戳格式
+  timestamp_format: "%Y%m%d_%H%M%S"
+  
+  # 是否自动打开输出目录
+  auto_open_directory: true
+  
+  # 是否压缩输出文件
+  compress_output: false

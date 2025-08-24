@@ -1,0 +1,111 @@
+# AI代码上下文分析工具 - 应用配置文件
+
+application:
+  language: "zh_CN"  # zh_CN, en_US
+  auto_save: true
+  recent_projects_limit: 10
+  window_geometry:
+    width: 1200
+    height: 800
+    x: 100
+    y: 100
+
+performance:
+  max_file_size: "10MB"
+  max_total_size: "100MB"
+  worker_threads: 4
+  enable_file_watching: true
+  cache_enabled: true
+  cache_size_limit: "50MB"
+
+parsing:
+  ignore_patterns:
+    directories: 
+      - "node_modules"
+      - "__pycache__"
+      - ".git"
+      - "build"
+      - "dist"
+      - ".vscode"
+      - ".idea"
+      - "target"
+      - "bin"
+      - "obj"
+      - ".next"
+      - ".nuxt"
+      - "vendor"
+      - "third_party"
+    files:
+      - "*.log"
+      - "*.tmp"
+      - "*.cache"
+      - "*.pyc"
+      - "*.pyo"
+      - "*.class"
+      - "*.o"
+      - "*.obj"
+      - "*.exe"
+      - "*.dll"
+      - "*.so"
+      - "*.dylib"
+      - "package-lock.json"
+      - "yarn.lock"
+      - "Pipfile.lock"
+  
+  include_extensions:
+    - "py"
+    - "js"
+    - "ts"
+    - "tsx"
+    - "jsx"
+    - "java"
+    - "cpp"
+    - "c"
+    - "h"
+    - "hpp"
+    - "cs"
+    - "go"
+    - "rs"
+    - "rb"
+    - "php"
+    - "swift"
+    - "kt"
+    - "dart"
+    - "html"
+    - "css"
+    - "scss"
+    - "sass"
+    - "vue"
+    - "svelte"
+    - "yml"
+    - "yaml"
+    - "json"
+    - "xml"
+    - "sql"
+    - "sh"
+    - "bash"
+    - "lua"
+    - "r"
+
+export:
+  default_format: "llmtxt"
+  output_directory: "./exports"
+  auto_open_result: true
+  include_file_tree: true
+  include_symbols: true
+  include_comments: true
+  include_imports: true
+  max_file_preview_lines: 1000
+  timestamp_format: "%Y%m%d_%H%M%S"
+
+ui:
+  file_tree:
+    show_hidden_files: false
+    lazy_loading: true
+    expand_depth: 2
+  preview:
+    syntax_highlighting: true
+    line_numbers: true
+    word_wrap: true
+  dialogs:
+    remember_last_directory: true

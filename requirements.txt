@@ -1,0 +1,17 @@
+# AI代码上下文分析工具 - 运行时依赖
+
+# UI框架
+PySide6>=6.7.0,<7.0.0
+
+# 代码解析核心
+py-tree-sitter>=0.21.3,<1.0.0
+tree-sitter-language-pack>=1.8.1,<2.0.0
+
+# 可选深度分析
+antlr4-python3-runtime>=4.13.0,<5.0.0
+
+# 工具库
+chardet>=5.2.0,<6.0.0          # 文件编码检测
+watchdog>=4.0.0,<5.0.0         # 文件系统监控
+PyYAML>=6.0.1,<7.0.0           # 配置文件解析
+typing-extensions>=4.8.0       # 类型注解支持（Python < 3.11）
