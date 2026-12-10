@@ -432,8 +432,8 @@ MIT License - 详见 [LICENSE](LICENSE) 文件
 ## 📞 支持
 
 - 📧 邮箱: support@codeanalyzer.local
-- 🐛 问题反馈: [GitHub Issues](https://github.com/your-repo/issues)
-- 📖 文档: [项目Wiki](https://github.com/your-repo/wiki)
+- 🐛 问题反馈: [GitHub Issues](https://github.com/anyme123/ai-code-context-analyzer/issues)
+- 📖 文档: [使用说明 (README)](https://github.com/anyme123/ai-code-context-analyzer#-使用说明)
 
 ## 🙏 致谢
 
